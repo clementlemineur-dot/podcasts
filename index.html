@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src https:; base-uri 'self'; form-action 'none'">
+<title>Podcasts EN</title>
+<meta name="theme-color" content="#0e0e1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Podcasts EN">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect fill="currentColor" x="6" y="4.5" width="4" height="15" rx="1.2"/><rect fill="currentColor" x="14" y="4.5" width="4" height="15" rx="1.2"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><rect fill="currentColor" x="5" y="5" width="2.6" height="14" rx="1"/><path fill="currentColor" d="M19 6.2v11.6a.9.9 0 0 1-1.4.75L9.3 12.75a.9.9 0 0 1 0-1.5l8.3-5.8A.9.9 0 0 1 19 6.2z"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><rect fill="currentColor" x="16.4" y="5" width="2.6" height="14" rx="1"/><path fill="currentColor" d="M5 6.2v11.6a.9.9 0 0 0 1.4.75l8.3-5.8a.9.9 0 0 0 0-1.5L6.4 5.45A.9.9 0 0 0 5 6.2z"/></symbol>
+  <symbol id="i-back15" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></g><text x="12.4" y="15.4" text-anchor="middle" font-size="7.4" font-weight="700" fill="currentColor" font-family="-apple-system,system-ui,sans-serif">15</text></symbol>
+  <symbol id="i-fwd30" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></g><text x="11.6" y="15.4" text-anchor="middle" font-size="7.4" font-weight="700" fill="currentColor" font-family="-apple-system,system-ui,sans-serif">30</text></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></g></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></g></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 9l7 7 7-7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-subs" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6.5 11h4.5M13.5 11h4M6.5 15h7M16.5 15h1"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle fill="currentColor" cx="5" cy="12" r="2"/><circle fill="currentColor" cx="12" cy="12" r="2"/><circle fill="currentColor" cx="19" cy="12" r="2"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></symbol>
+</svg>
+
+<main id="app">
+  <section id="v-accueil" class="vue" hidden>
+    <div class="accueil">
+      <img src="icon-180.png" alt="" class="logo" width="84" height="84">
+      <h1>Podcasts EN</h1>
+      <p class="sous">Tes podcasts OneDrive, avec les sous-titres anglais et la traduction en français.</p>
+      <p id="accueil-msg" class="msg" hidden></p>
+      <button id="btn-login" class="btn-plein">Se connecter avec Microsoft</button>
+      <p id="astuce-install" class="astuce" hidden>Pour l'avoir comme une app : bouton Partager de Safari, puis « Sur l'écran d'accueil ». Connecte-toi ensuite depuis l'icône.</p>
+    </div>
+  </section>
+
+  <section id="v-dossier" class="vue" hidden>
+    <header class="barre">
+      <button id="dossier-retour" class="ico" aria-label="Retour" hidden><svg><use href="#i-left"/></svg></button>
+      <h2>Où sont tes podcasts ?</h2>
+    </header>
+    <div class="pad">
+      <label for="lien">Colle le lien du dossier OneDrive</label>
+      <div class="ligne-input">
+        <input id="lien" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://onedrive.live.com/…">
+        <button id="btn-lien" class="btn-plein">Valider</button>
+      </div>
+      <p class="aide">Dans OneDrive, ouvre le dossier puis copie l'adresse de la page, ou utilise Partager puis Copier le lien.</p>
+      <p id="dossier-err" class="erreur" hidden></p>
+      <div class="ou"><span>ou</span></div>
+      <h3>Parcourir mon OneDrive</h3>
+      <p id="nav-chemin" class="chemin"></p>
+      <ul id="nav-liste" class="nav-liste"></ul>
+      <button id="btn-choisir" class="btn-plein large" hidden>Choisir ce dossier</button>
+    </div>
+  </section>
+
+  <section id="v-liste" class="vue" hidden>
+    <header class="entete">
+      <div><h1>Podcasts</h1><p id="liste-dossier" class="sous"></p></div>
+      <div class="actions">
+        <button id="btn-maj" class="ico" aria-label="Actualiser"><svg><use href="#i-refresh"/></svg></button>
+        <button id="btn-reglages" class="ico" aria-label="Réglages"><svg><use href="#i-more"/></svg></button>
+      </div>
+    </header>
+    <p id="liste-etat" class="etat" hidden></p>
+    <ul id="episodes" class="episodes"></ul>
+  </section>
+</main>
+
+<div id="mini" class="mini" hidden>
+  <div class="mini-prog"><i id="mini-barre"></i></div>
+  <button id="mini-ouvrir" class="mini-info">
+    <span id="mini-cover" class="cover petit"></span>
+    <span class="mini-txt"><b id="mini-titre"></b><small id="mini-temps"></small></span>
+  </button>
+  <button id="mini-play" class="ico" aria-label="Lecture"><svg><use href="#i-play"/></svg></button>
+</div>
+
+<section id="lecteur" class="feuille bleu" aria-hidden="true" aria-label="Lecteur">
+  <header class="barre-feuille">
+    <button id="lect-fermer" class="ico" aria-label="Réduire"><svg><use href="#i-down"/></svg></button>
+    <div class="centre"><small>En cours de lecture</small><b id="lect-dossier"></b></div>
+    <span></span>
+  </header>
+  <div class="lect-corps">
+    <div class="pochette-cadre">
+      <div id="lect-cover" class="cover grand"></div>
+      <button id="lect-soustitres" class="pastille"><svg><use href="#i-subs"/></svg>Sous-titres</button>
+    </div>
+    <div class="lect-titres"><h2 id="lect-titre"></h2><p id="lect-auteur"></p></div>
+    <div class="progression">
+      <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Position dans l'épisode">
+      <div class="temps"><span id="t-ecoule">0:00</span><span id="t-reste">-0:00</span></div>
+    </div>
+    <div class="commandes">
+      <button id="b-moins" class="ico moyen" aria-label="Reculer de 15 secondes"><svg><use href="#i-back15"/></svg></button>
+      <button id="b-prec" class="ico moyen" aria-label="Épisode précédent"><svg><use href="#i-prev"/></svg></button>
+      <button id="b-play" class="play" aria-label="Lecture"><svg><use href="#i-play"/></svg></button>
+      <button id="b-suiv" class="ico moyen" aria-label="Épisode suivant"><svg><use href="#i-next"/></svg></button>
+      <button id="b-plus" class="ico moyen" aria-label="Avancer de 30 secondes"><svg><use href="#i-fwd30"/></svg></button>
+    </div>
+    <div class="lect-bas"><button id="b-vitesse" class="puce">Vitesse 1×</button></div>
+  </div>
+</section>
+
+<section id="paroles" class="feuille bleu" aria-hidden="true" aria-label="Sous-titres">
+  <header class="barre-feuille">
+    <button id="par-fermer" class="ico" aria-label="Fermer"><svg><use href="#i-x"/></svg></button>
+    <div class="centre"><b id="par-titre"></b><small id="par-temps"></small></div>
+    <span></span>
+  </header>
+  <div id="lignes" class="lignes"></div>
+  <p id="par-msg" class="par-msg" hidden></p>
+  <button id="revenir" class="revenir" hidden>Revenir à la phrase en cours</button>
+  <footer class="par-bas">
+    <div class="trait-prog"><i id="par-barre"></i></div>
+    <div class="par-cmd">
+      <button id="p-phrase" class="puce"><svg><use href="#i-replay"/></svg>Phrase</button>
+      <button id="p-play" class="play petit" aria-label="Lecture"><svg><use href="#i-play"/></svg></button>
+      <button id="p-fr" class="puce" aria-pressed="true">Traduction</button>
+    </div>
+  </footer>
+</section>
+
+<section id="reglages" class="feuille sombre" aria-hidden="true" aria-label="Réglages">
+  <header class="barre-feuille">
+    <button id="reg-fermer" class="ico" aria-label="Fermer"><svg><use href="#i-down"/></svg></button>
+    <div class="centre"><b>Réglages</b></div>
+    <span></span>
+  </header>
+  <div class="pad">
+    <h3>Compte Microsoft</h3>
+    <p id="reg-compte" class="carte"></p>
+    <h3>Dossier des podcasts</h3>
+    <p id="reg-dossier" class="carte"></p>
+    <button id="reg-changer" class="btn-ligne">Changer de dossier</button>
+    <button id="reg-deco" class="btn-ligne danger">Se déconnecter</button>
+    <p class="version">Version 1 du 4 décembre 2026. Les sous-titres se préparent sur le PC avec « Preparer les podcasts ».</p>
+  </div>
+</section>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<audio id="audio" preload="metadata" playsinline></audio>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
